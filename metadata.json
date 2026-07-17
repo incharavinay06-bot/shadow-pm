@@ -1,0 +1,6 @@
+{
+  "name": "Shadow PM",
+  "description": "An autonomous AI project manager that processes chaotic meeting transcripts into clean, actionable, programmatically ready developer tasks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
